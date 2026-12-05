@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Telegram botundan para kazanma — MGRAM open source</title>
+<meta name="description" content="Telegram botundan para kazanma: zorunlu abonelik (sponsor görevleri) ve Reply Ads, aiogram 3 için tek dosyada. Sahibine %70. Testler, CI, MIT.">
+<link rel="canonical" href="https://mgram-web.github.io/tr/"><link rel="alternate" hreflang="en" href="https://mgram-web.github.io/"><link rel="alternate" hreflang="ru" href="https://mgram-web.github.io/ru/"><link rel="alternate" hreflang="es" href="https://mgram-web.github.io/es/"><link rel="alternate" hreflang="pt" href="https://mgram-web.github.io/pt/"><link rel="alternate" hreflang="id" href="https://mgram-web.github.io/id/"><link rel="alternate" hreflang="tr" href="https://mgram-web.github.io/tr/"><link rel="alternate" hreflang="x-default" href="https://mgram-web.github.io/">
+<meta property="og:title" content="Telegram botundan para kazanma"><meta property="og:description" content="Telegram botunuzu gelir kaynağına dönüştüren hazır şablon — tek bir Python dosyasında.">
+<meta property="og:image" content="https://mgram-web.github.io/assets/tr.png"><meta property="og:url" content="https://mgram-web.github.io/tr/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://mgram.biz/favicon.ico">
+<style>*{box-sizing:border-box}body{margin:0;background:#090909;color:#f3f3f5;font:16px/1.6 Montserrat,Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:#f2c94c;text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:28px 20px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:#f3f3f5}
+.brand img{width:34px;height:34px;border-radius:9px}.langs a{color:#a9a9b2;margin-left:12px;font-size:14px}.langs a.on{color:#f3f3f5;font-weight:700}
+img.banner{width:100%;border-radius:16px;display:block}h1{font-size:34px;line-height:1.2;margin:26px 0 8px;letter-spacing:-.02em}.tag{color:#a9a9b2;font-size:18px;margin:0 0 18px}
+p{color:#d6d6dc}h2{font-size:22px;margin:34px 0 12px}table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:11px 12px;border-bottom:1px solid #222;text-align:left;vertical-align:top}
+th{color:#a9a9b2;font-weight:600}pre{background:#121214;border:1px solid #23232a;border-radius:12px;padding:16px;overflow:auto;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;color:#e8e8ee}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.btn{display:inline-block;padding:11px 18px;border-radius:99px;background:#f2c94c;color:#1c1500;font-weight:700}.btn.o{background:#17171a;color:#f3f3f5;border:1px solid #2a2a30}
+.btn:hover{text-decoration:none;filter:brightness(1.05)}footer{margin-top:40px;color:#6d6d76;font-size:14px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mgram.biz/#organization", "name": "MGRAM", "url": "https://mgram.biz/", "email": "support@mgram.biz", "logo": "https://mgram.biz/logo.png", "sameAs": ["https://github.com/mgram-web", "https://t.me/mgram", "https://t.me/mgram_channel"]}, {"@type": "SoftwareSourceCode", "name": "telegram-bot-para-kazanma", "codeRepository": "https://github.com/mgram-web/telegram-bot-para-kazanma", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "description": "Telegram botundan para kazanma: zorunlu abonelik (sponsor görevleri) ve Reply Ads, aiogram 3 için tek dosyada. Sahibine %70. Testler, CI, MIT.", "inLanguage": "tr", "author": {"@id": "https://mgram.biz/#organization"}, "runtimePlatform": "Python 3.10+, aiogram 3"}, {"@type": "SoftwareSourceCode", "name": "mgram-sdk", "codeRepository": "https://github.com/mgram-web/mgram-sdk", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "description": "Python SDK for the MGRAM API: Telegram bot monetization — sponsor tasks (force subscribe) and Reply Ads; aiogram 3, python-telegram-bot, webhooks.", "author": {"@id": "https://mgram.biz/#organization"}}, {"@type": "WebPage", "url": "https://mgram-web.github.io/tr/", "name": "Telegram botundan para kazanma", "inLanguage": "tr", "description": "Telegram botunuzu gelir kaynağına dönüştüren hazır şablon — tek bir Python dosyasında."}]}</script>
+</head>
+<body><div class="w">
+<div class="top"><a class="brand" href="https://mgram.biz/tr?utm_source=github&utm_medium=mgram-web.github.io&utm_campaign=tr&utm_content=brand"><img src="https://mgram.biz/logo.png" alt="">MGRAM</a><nav class="langs"><a href="/" hreflang="en" class="">English</a><a href="/ru/" hreflang="ru" class="">Русский</a><a href="/es/" hreflang="es" class="">Español</a><a href="/pt/" hreflang="pt" class="">Português</a><a href="/id/" hreflang="id" class="">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" class="on">Türkçe</a></nav></div>
+<img class="banner" src="https://mgram-web.github.io/assets/tr.png" alt="Telegram botundan para kazanma">
+<h1>Telegram botundan para kazanma</h1>
+<p class="tag">Telegram botunuzu gelir kaynağına dönüştüren hazır şablon — tek bir Python dosyasında.</p>
+<p>Bu depo Telegram botunuzu MGRAM reklam ağına bağlar. Bot cevap vermeden önce sponsor görevleri gösterir (kanala katıl, botu başlat) — bu zorunlu aboneliktir; faydalı bir cevaptan sonra kısa bir Reply Ad gösterir. Her yerleşimden %70 sizindir, ilk kullanıcıdan itibaren, ödemeler USDT ile. MGRAM yanıt vermezse veya görev yoksa kullanıcı devam eder — botunuz asla bozulmaz.</p>
+<div class="ctas"><a class="btn" href="https://github.com/mgram-web/telegram-bot-para-kazanma">GitHub · telegram-bot-para-kazanma</a><a class="btn o" href="https://t.me/mgram?start=add_token-gh_g_tr">Botunuzu @mgram&#x27;da bağlayın</a><a class="btn o" href="https://mgram.biz/tr?utm_source=github&utm_medium=mgram-web.github.io&utm_campaign=tr&utm_content=cta">mgram.biz</a></div>
+<h2>aiogram 3&#x27;te üç satır</h2>
+<pre>from mgram_gate import MgramClient, MgramGate
+
+gate = MgramGate(MgramClient(MGRAM_API_KEY))
+gate.setup(dp)               # cevaptan önce sponsor görevleri
+await gate.show_ad(message)  # faydalı cevaptan sonra reklam</pre>
+<h2>Nasıl çalışır</h2>
+<table><tr><th>Adım</th><th>Kullanıcının gördüğü</th><th>API isteği</th></tr><tr><td>1</td><td>Botunuza yazar</td><td><code>—</code></td></tr><tr><td>2</td><td>Sponsor butonları ve «✅ Kontrol et»</td><td><code>POST /tasks</code></td></tr><tr><td>3</td><td>«Kontrol et»e basar — erişim açılır</td><td><code>POST /tasks/check</code></td></tr><tr><td>4</td><td>Botunuzun cevabı</td><td><code>—</code></td></tr><tr><td>5</td><td>Botunuzdan kısa bir reklam</td><td><code>POST /reply-ads/show</code></td></tr></table>
+<h2>Açık kaynak depolar</h2>
+<table><tr><td>Bot şablonu</td><td><a href="https://github.com/mgram-web/telegram-bot-para-kazanma">mgram-web/telegram-bot-para-kazanma</a></td></tr>
+<tr><td>SDK</td><td><a href="https://github.com/mgram-web/mgram-sdk">mgram-web/mgram-sdk</a> — Python SDK: API istemcisi, aiogram 3 ve python-telegram-bot, webhook&#x27;lar</td></tr>
+<tr><td>API</td><td><a href="https://api.mgram.biz/?utm_source=github&utm_medium=mgram-web.github.io&utm_campaign=tr&utm_content=api">api.mgram.biz</a> · <a href="https://mgram.biz/openapi.json">OpenAPI</a> · <a href="https://mgram.biz/en/developers?utm_source=github&utm_medium=mgram-web.github.io&utm_campaign=tr&utm_content=dev">Node.js · Mini App</a></td></tr></table>
+<h2>Diğer dillerdeki şablonlar</h2>
+<table><tr><td>English</td><td><a href="https://github.com/mgram-web/telegram-bot-monetization">mgram-web/telegram-bot-monetization</a></td></tr><tr><td>Русский</td><td><a href="https://github.com/mgram-web/monetizaciya-telegram-bota">mgram-web/monetizaciya-telegram-bota</a></td></tr><tr><td>Español</td><td><a href="https://github.com/mgram-web/monetizar-bot-telegram">mgram-web/monetizar-bot-telegram</a></td></tr><tr><td>Português</td><td><a href="https://github.com/mgram-web/ganhar-dinheiro-bot-telegram">mgram-web/ganhar-dinheiro-bot-telegram</a></td></tr><tr><td>Bahasa Indonesia</td><td><a href="https://github.com/mgram-web/monetisasi-bot-telegram">mgram-web/monetisasi-bot-telegram</a></td></tr></table>
+<footer>MIT © MGRAM · <a href="https://mgram.biz/tr?utm_source=github&utm_medium=mgram-web.github.io&utm_campaign=tr&utm_content=footer">mgram.biz</a> · <a href="https://t.me/mgram?start=gh_g_tr_footer">@mgram</a> · Destek: <a href="mailto:support@mgram.biz">support@mgram.biz</a></footer>
+</div></body></html>
